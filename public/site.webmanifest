@@ -1,0 +1,22 @@
+{
+  "name": "Klussenbedrijf Emil Broers",
+  "short_name": "Emil Broers",
+  "description": "Klussenbedrijf in Hoorn - Complete verbouwingen, installatietechniek en onderhoud sinds 2010",
+  "icons": [
+    {
+      "src": "/305919370_506801501446505_8883076680220977533_n.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/305919370_506801501446505_8883076680220977533_n.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#FF4600",
+  "background_color": "#ffffff",
+  "display": "standalone",
+  "start_url": "/",
+  "scope": "/"
+}

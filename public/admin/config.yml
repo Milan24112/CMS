@@ -1,0 +1,55 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "public/uploads"
+public_folder: "/uploads"
+
+collections:
+  - name: "pages"
+    label: "Pagina's"
+    folder: "content/pages"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Titel", name: "title", widget: "string" }
+      - { label: "Beschrijving", name: "description", widget: "text", required: false }
+      - { label: "Publicatie Datum", name: "date", widget: "datetime" }
+      - { label: "Inhoud", name: "body", widget: "markdown" }
+
+  - name: "diensten"
+    label: "Diensten"
+    folder: "content/diensten"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Titel", name: "title", widget: "string" }
+      - { label: "Kort Beschrijving", name: "excerpt", widget: "text" }
+      - { label: "Afbeelding", name: "image", widget: "image", required: false }
+      - { label: "Publicatie Datum", name: "date", widget: "datetime" }
+      - { label: "Inhoud", name: "body", widget: "markdown" }
+
+  - name: "projecten"
+    label: "Projecten"
+    folder: "content/projecten"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Titel", name: "title", widget: "string" }
+      - { label: "Categorie", name: "category", widget: "select", options: ["Timmerwerk", "Renovatie", "Installatie", "Overig"] }
+      - { label: "Hoofdafbeelding", name: "image", widget: "image" }
+      - { label: "Gallerij", name: "gallery", widget: "list", field: { label: "Afbeelding", name: "image", widget: "image" }, required: false }
+      - { label: "Publicatie Datum", name: "date", widget: "datetime" }
+      - { label: "Beschrijving", name: "body", widget: "markdown" }
+
+  - name: "reviews"
+    label: "Reviews"
+    folder: "content/reviews"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Naam", name: "name", widget: "string" }
+      - { label: "Beoordeling", name: "rating", widget: "number", min: 1, max: 5, value_type: "int" }
+      - { label: "Review Tekst", name: "body", widget: "text" }
+      - { label: "Datum", name: "date", widget: "datetime" }
+      - { label: "Locatie", name: "location", widget: "string", required: false }
